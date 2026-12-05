@@ -5,7 +5,7 @@
 ## 开工前
 
 1. 读 [FACE_SPEC.md](FACE_SPEC.md) 和 [REFERENCES.md](REFERENCES.md)。
-2. 脸的立绘参考图向所有者索取（不在仓库里）。
+2. 身份目标看 PORTRAIT_GUIDE.md 与 `reference/portrait/` 图包。
 3. 身体比例与站姿见关联仓库 [forsaken-wardrobe-body-model](https://github.com/j101311/forsaken-wardrobe-body-model)。
 
 ## 交付物放哪
