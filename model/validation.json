@@ -1,0 +1,33 @@
+{
+  "poly_head": 4133,
+  "pass_head": true,
+  "anchors": {
+    "neck_ring_center": [
+      0.0,
+      -0.28,
+      1.575
+    ],
+    "neck_ring_radius_m": 0.038,
+    "hat_anchor": [
+      0.0,
+      -0.295,
+      1.755
+    ],
+    "hat_radius_m": 0.11,
+    "glasses_nose_bridge": [
+      0.0,
+      -0.405,
+      1.615
+    ],
+    "glasses_ear_L": [
+      -0.095,
+      -0.3,
+      1.615
+    ],
+    "glasses_ear_R": [
+      0.095,
+      -0.3,
+      1.615
+    ]
+  }
+}
